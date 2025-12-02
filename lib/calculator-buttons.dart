@@ -11,7 +11,7 @@ class CalculatorButtons extends StatelessWidget {
     ['7', '8', '9', Calculations.DIVIDE],
     ['4', '5', '6', Calculations.MULTIPLY],
     ['1', '2', '3', Calculations.SUBTRACT],
-    [Calculations.PERIOD, '0', '00', Calculations.ADD],
+    [Calculations.PERIOD, '0', Calculations.ADD],
     [Calculations.CLEAR, Calculations.EQUAL]
   ];
 
